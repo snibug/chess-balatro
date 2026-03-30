@@ -1,0 +1,34 @@
+{
+  "name": "Baseline (no mechanics)",
+  "runs": 20,
+  "global": {
+    "board_size": 5,
+    "hand_size": 3,
+    "base_capture_score": 10,
+    "combo_bonus_per_chain": 0.0,
+    "combo_break_penalty": 0,
+    "hp": 0,
+    "hp_loss_per_capture": 0,
+    "mana_enabled": false,
+    "mana_start": 0,
+    "mana_regen": 0,
+    "mana_cost": { "pawn": 0, "knight": 0, "bishop": 0, "rook": 0, "queen": 0 },
+    "board_cap": 0,
+    "placement_cooldown": 0,
+    "placement_zone_rows": 5,
+    "has_king": false,
+    "deck_corruption": false,
+    "lives": 0,
+    "start_deck": { "pawn": 5, "knight": 3, "bishop": 3, "rook": 2, "queen": 2 }
+  },
+  "waves": [
+    { "enemies": 3, "max_turns": 15, "enemies_per_turn": 1, "reinforce_interval": 0, "reinforce_count": 0, "enemy_pool": ["pawn","knight"], "obstacles": 0, "traps": 0, "erosion": 0, "bomb_enemies": 0, "split_enemies": 0, "armored_enemies": 0, "teleport_enemies": 0, "buff_tiles": 0 },
+    { "enemies": 4, "max_turns": 14, "enemies_per_turn": 1, "reinforce_interval": 0, "reinforce_count": 0, "enemy_pool": ["pawn","knight","bishop"], "obstacles": 0, "traps": 0, "erosion": 0, "bomb_enemies": 0, "split_enemies": 0, "armored_enemies": 0, "teleport_enemies": 0, "buff_tiles": 0 },
+    { "enemies": 5, "max_turns": 13, "enemies_per_turn": 1, "reinforce_interval": 0, "reinforce_count": 0, "enemy_pool": ["knight","bishop","rook"], "obstacles": 0, "traps": 0, "erosion": 0, "bomb_enemies": 0, "split_enemies": 0, "armored_enemies": 0, "teleport_enemies": 0, "buff_tiles": 0 },
+    { "enemies": 5, "max_turns": 12, "enemies_per_turn": 2, "reinforce_interval": 0, "reinforce_count": 0, "enemy_pool": ["knight","bishop","rook"], "obstacles": 0, "traps": 0, "erosion": 0, "bomb_enemies": 0, "split_enemies": 0, "armored_enemies": 0, "teleport_enemies": 0, "buff_tiles": 0 },
+    { "enemies": 6, "max_turns": 11, "enemies_per_turn": 2, "reinforce_interval": 0, "reinforce_count": 0, "enemy_pool": ["knight","bishop","rook","queen"], "obstacles": 0, "traps": 0, "erosion": 0, "bomb_enemies": 0, "split_enemies": 0, "armored_enemies": 0, "teleport_enemies": 0, "buff_tiles": 0 },
+    { "enemies": 7, "max_turns": 10, "enemies_per_turn": 2, "reinforce_interval": 0, "reinforce_count": 0, "enemy_pool": ["bishop","rook","queen"], "obstacles": 0, "traps": 0, "erosion": 0, "bomb_enemies": 0, "split_enemies": 0, "armored_enemies": 0, "teleport_enemies": 0, "buff_tiles": 0 },
+    { "enemies": 7, "max_turns": 10, "enemies_per_turn": 2, "reinforce_interval": 5, "reinforce_count": 1, "enemy_pool": ["rook","queen","knight"], "obstacles": 0, "traps": 0, "erosion": 0, "bomb_enemies": 0, "split_enemies": 0, "armored_enemies": 0, "teleport_enemies": 0, "buff_tiles": 0 },
+    { "enemies": 5, "max_turns": 12, "enemies_per_turn": 2, "reinforce_interval": 4, "reinforce_count": 1, "enemy_pool": ["queen","queen","rook","bishop"], "obstacles": 0, "traps": 0, "erosion": 0, "bomb_enemies": 0, "split_enemies": 0, "armored_enemies": 0, "teleport_enemies": 0, "buff_tiles": 0 }
+  ]
+}
